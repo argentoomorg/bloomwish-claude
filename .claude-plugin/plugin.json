@@ -1,0 +1,14 @@
+{
+  "name": "bloomwish",
+  "displayName": "Bloomwish",
+  "version": "1.0.0",
+  "description": "Read a shared wishlist, see which gifts are reserved and check the exact product links and variants saved in Bloomwish.",
+  "author": {
+    "name": "Argentoom FZE LLC",
+    "url": "https://bloomwish.app"
+  },
+  "homepage": "https://bloomwish.app/agents/",
+  "keywords": ["bloomwish", "wishlist", "gifts", "shopping"],
+  "privacyPolicyUrl": "https://bloomwish.app/privacy-policy/",
+  "icon": "./.claude-plugin/icon.png"
+}
