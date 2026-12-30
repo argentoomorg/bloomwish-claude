@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bloomwish": {
+      "type": "http",
+      "url": "https://bloomwish.app/mcp"
+    }
+  }
+}
